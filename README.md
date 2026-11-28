@@ -576,3 +576,4 @@ It documents my journey from programming fundamentals to enterprise application 
 **Learn | Practice | Develop | Test | Deploy**
 
 ⭐ If you find this repository useful, feel free to explore and learn along with me!
+Learning Full Stack .NET Development, covering C#, ASP.NET Core, Web API, SQL Server, Entity Framework Core, Angular, React, and Azure.
